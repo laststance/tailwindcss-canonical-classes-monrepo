@@ -2,6 +2,13 @@ packages:
   - "packages/*"
   - "playground"
 
+allowBuilds:
+  sharp: false
+  unrs-resolver: false
+
+overrides:
+  "@tailwindcss/language-service>postcss": 8.5.34
+  "@tailwindcss/language-service>postcss-selector-parser": 6.1.6
 
 # Supply-chain security (migrated from .npmrc 2026-05-07)
 minimumReleaseAge: 1440
